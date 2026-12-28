@@ -37,11 +37,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/whitelex/taskyy-mcp.git"
+    "url": "https://github.com/taskyy-io/taskyy-mcp.git"
   },
-  "homepage": "https://github.com/whitelex/taskyy-mcp#readme",
+  "homepage": "https://github.com/taskyy-io/taskyy-mcp#readme",
   "bugs": {
-    "url": "https://github.com/whitelex/taskyy-mcp/issues"
+    "url": "https://github.com/taskyy-io/taskyy-mcp/issues"
   },
   "engines": {
     "node": ">=20.0.0"
