@@ -231,7 +231,7 @@ MCP endpoint: `POST http://127.0.0.1:3100/mcp` · Health check: `GET http://127.
 ### Run Directly From GitHub (No npm Registry Needed)
 
 ```bash
-git clone https://github.com/whitelex/taskyy-mcp.git
+git clone https://github.com/taskyy-io/taskyy-mcp.git
 cd taskyy-mcp
 npm install
 npm run build
